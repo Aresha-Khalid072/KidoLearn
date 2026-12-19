@@ -1,0 +1,11 @@
+body {
+  background-color: #fff8e7;
+}
+
+.hover-grow {
+  transition: transform 0.2s;
+}
+
+.hover-grow:hover {
+  transform: translateY(-8px);
+}
